@@ -2,16 +2,14 @@
 
 Starter kits for each Mintlify theme. Copy a folder to start a docs site.
 
-- Root folders (`almond`, `linden`, `luma`, `maple`, `mint`, `sequoia`) use `themeVersion: 2`. Each one uses a different navigation layout to show its theme.
+- Root folders (`almond`, `linden`, `luma`, `maple`, `mint`, `sequoia`) use `themeVersion: 2`. They share the same pages and navigation, so you can compare how each theme lays it out.
 - `v1/` keeps the original v1 starter kits, including `aspen`, `palm`, and `willow`.
 
-| Theme | Navigation |
-| --- | --- |
-| mint | Tabs with global anchors |
-| maple | Tabs, with anchors inside Guides |
-| luma | Tabs |
-| linden | Products, tabs, and versions |
-| almond | Products with dropdowns |
-| sequoia | Tabs, with an API reference that shows request examples |
+Each v2 kit includes:
 
-Preview a theme with `mint dev` from its folder.
+- Guides on writing, customizing and AI features, using current `mint` CLI commands
+- Products (Docs, API), versions (v2, v1), tabs, a tab menu, and global anchors
+- An API reference built from a trimmed [Swagger Petstore](https://petstore3.swagger.io) spec, so **Try it** sends real requests
+- A changelog and an `AGENTS.md` for coding agents
+
+Preview a kit with `mint dev` from its folder.

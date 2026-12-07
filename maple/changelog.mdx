@@ -1,22 +1,23 @@
 ---
-title: 'Changelog'
-description: 'New features and improvements'
+title: "Changelog"
+description: "What's new in the Petstore API."
+icon: "clock"
 ---
 
-<Update label="March 2026" description="v2.1.0">
-  ## Search filters
+<Update label="December 2026" description="v3.2" tags={["API", "Feature"]}>
+  ## Store orders
 
-  Filter search results by section, and jump to a result with the keyboard.
+  Place an order with [`POST /store/order`](/api-reference/store/place-order) and check stock with [`GET /store/inventory`](/api-reference/store/inventory).
 </Update>
 
-<Update label="February 2026" description="v2.0.0">
-  ## New layout
+<Update label="November 2026" description="v3.1" tags={["API", "Deprecation"]}>
+  ## Find pets by tags is deprecated
 
-  Navigation, tabs, and the table of contents follow the new theme layout.
+  [`GET /pet/findByTags`](/api-reference/pets/find-by-tags) still works, but will be removed in v4. Use [`GET /pet/findByStatus`](/api-reference/pets/list) instead.
 </Update>
 
-<Update label="January 2026" description="v1.4.0">
-  ## API playground
+<Update label="October 2026" description="v3.0" tags={["Webhooks"]}>
+  ## Adoption webhook
 
-  Send requests from any endpoint page and copy the response.
+  Get a [`pet.adopted`](/api-reference/webhooks/pet-adopted) event when a pet's status changes to `sold`.
 </Update>

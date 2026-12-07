@@ -1,0 +1,44 @@
+---
+title: "Theme and branding"
+description: "Colors, logo, fonts and theme."
+icon: "palette"
+---
+
+## Theme
+
+```json docs.json
+{
+  "theme": "maple",
+  "themeVersion": 2
+}
+```
+
+`themeVersion: 2` turns on the new layouts. The v2 themes are Mint, Maple, Luma, Linden, Almond and Sequoia. Each starter kit in [mintlify/themes](https://github.com/mintlify/themes) has the same pages, so you can compare them.
+
+## Colors
+
+```json docs.json
+"colors": {
+  "primary": "#16A34A",
+  "light": "#07C983",
+  "dark": "#15803D"
+}
+```
+
+`primary` colors links and buttons. `light` replaces it in dark mode.
+
+## Logo and favicon
+
+```json docs.json
+"logo": {
+  "light": "/logo/light.svg",
+  "dark": "/logo/dark.svg"
+},
+"favicon": "/favicon.svg"
+```
+
+Swap the files in `logo/` and keep the paths, or point at your own.
+
+## Everything else
+
+Fonts, backgrounds, the navbar, footer and banner are all in `docs.json`. See the [settings reference](https://mintlify.com/docs/organize/settings).

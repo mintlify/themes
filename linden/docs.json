@@ -8,13 +8,6 @@
     "light": "#FF5522",
     "dark": "#FF5522"
   },
-  "navbar": {
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
   "background": {
     "color": {
       "light": "#FEFCF8",
@@ -22,57 +15,110 @@
     }
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.png",
+    "dark": "/logo/dark.png"
+  },
   "navigation": {
     "products": [
       {
         "product": "Docs",
         "icon": "book-open",
-        "tabs": [
+        "description": "Write, customize and ship your docs",
+        "versions": [
           {
-            "tab": "Documentation",
-            "versions": [
+            "version": "v2",
+            "tag": "Latest",
+            "tabs": [
               {
-                "version": "v2",
+                "tab": "Guides",
+                "icon": "book",
                 "groups": [
                   {
-                    "group": "Get Started",
+                    "group": "Get started",
+                    "icon": "rocket",
                     "pages": [
-                      "welcome",
+                      "index",
                       "quickstart",
                       "development"
                     ]
                   },
                   {
-                    "group": "Essentials",
+                    "group": "Write content",
+                    "icon": "pen-line",
                     "pages": [
-                      "essentials/markdown",
-                      "essentials/code",
-                      "essentials/images",
-                      "essentials/settings",
-                      "essentials/navigation",
-                      "essentials/reusable-snippets"
+                      "writing/pages",
+                      "writing/components",
+                      "writing/snippets"
+                    ]
+                  },
+                  {
+                    "group": "Customize",
+                    "icon": "palette",
+                    "pages": [
+                      "customize/navigation",
+                      "customize/theme"
+                    ]
+                  },
+                  {
+                    "group": "AI",
+                    "icon": "sparkles",
+                    "pages": [
+                      "ai/assistant",
+                      "ai/agents"
                     ]
                   }
                 ]
               },
               {
-                "version": "v1",
-                "groups": [
+                "tab": "Changelog",
+                "icon": "clock",
+                "pages": [
+                  "changelog"
+                ]
+              },
+              {
+                "tab": "Resources",
+                "icon": "compass",
+                "menu": [
                   {
-                    "group": "Get Started",
-                    "pages": [
-                      "versions/v1/introduction",
-                      "versions/v1/migrate"
-                    ]
+                    "item": "Components",
+                    "icon": "shapes",
+                    "description": "Every component, with examples",
+                    "href": "https://mintlify.com/docs/components"
+                  },
+                  {
+                    "item": "Settings",
+                    "icon": "settings",
+                    "description": "The full docs.json reference",
+                    "href": "https://mintlify.com/docs/organize/settings"
+                  },
+                  {
+                    "item": "Starter kits",
+                    "icon": "layout-template",
+                    "description": "This kit in every theme",
+                    "href": "https://github.com/mintlify/themes"
                   }
                 ]
               }
             ]
           },
           {
-            "tab": "Changelog",
-            "pages": [
-              "changelog"
+            "version": "v1",
+            "tabs": [
+              {
+                "tab": "Guides",
+                "icon": "book",
+                "groups": [
+                  {
+                    "group": "Get started",
+                    "pages": [
+                      "legacy/introduction",
+                      "legacy/upgrade"
+                    ]
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -80,39 +126,103 @@
       {
         "product": "API",
         "icon": "code",
+        "description": "The Petstore API, with a live playground",
         "tabs": [
           {
             "tab": "API reference",
+            "icon": "square-terminal",
             "groups": [
               {
-                "group": "API Documentation",
+                "group": "Overview",
                 "pages": [
                   "api-reference/introduction"
                 ]
               },
               {
-                "group": "Endpoint Examples",
+                "group": "Pets",
                 "pages": [
-                  "api-reference/endpoint/get",
-                  "api-reference/endpoint/create",
-                  "api-reference/endpoint/delete"
+                  "api-reference/pets/create",
+                  "api-reference/pets/get",
+                  "api-reference/pets/delete",
+                  {
+                    "group": "Search",
+                    "icon": "search",
+                    "expanded": true,
+                    "pages": [
+                      "api-reference/pets/list",
+                      "api-reference/pets/find-by-tags"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Store",
+                "pages": [
+                  "api-reference/store/inventory",
+                  "api-reference/store/place-order"
+                ]
+              },
+              {
+                "group": "Webhooks",
+                "pages": [
+                  "api-reference/webhooks/pet-adopted"
                 ]
               }
             ]
           }
         ]
       }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Documentation",
+          "icon": "book-open",
+          "href": "https://mintlify.com/docs"
+        },
+        {
+          "anchor": "Community",
+          "icon": "users",
+          "href": "https://mintlify.com/community"
+        },
+        {
+          "anchor": "Blog",
+          "icon": "newspaper",
+          "href": "https://mintlify.com/blog"
+        }
+      ]
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
     ]
   },
-  "logo": {
-    "light": "/logo/light.png",
-    "dark": "/logo/dark.png"
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://app.mintlify.com"
+    }
   },
   "footer": {
     "socials": {
       "x": "https://x.com/mintlify",
       "github": "https://github.com/mintlify",
-      "linkedin": "https://www.linkedin.com/company/mintsearch"
+      "linkedin": "https://linkedin.com/company/mintlify"
     }
   }
 }

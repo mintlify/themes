@@ -1,0 +1,33 @@
+---
+title: "Agents and LLMs"
+description: "Make your docs easy for AI tools to read."
+icon: "bot"
+tag: "New"
+---
+
+Every Mintlify site serves its content in formats AI tools read directly. You don't need to set anything up.
+
+| URL | What it serves |
+| --- | --- |
+| `/llms.txt` | An index of every page |
+| `/llms-full.txt` | Every page in one file |
+| `/<page>.md` | Any page as Markdown |
+| `/mcp` | An MCP server that searches your docs |
+
+## Contextual menu
+
+The **Copy page** button opens a menu that sends the page to ChatGPT, Claude, Cursor and more. Choose the options in `docs.json`:
+
+```json docs.json
+"contextual": {
+  "options": ["copy", "view", "chatgpt", "claude", "perplexity", "mcp", "cursor", "vscode"]
+}
+```
+
+## Coding agents
+
+`AGENTS.md` in this kit tells coding agents how to edit these docs. To give an agent Mintlify's own docs, run:
+
+```bash
+npx skills add https://mintlify.com/docs
+```

@@ -1,0 +1,46 @@
+---
+title: "Navigation"
+description: "How this kit's sidebar, tabs and pickers are built."
+icon: "map"
+---
+
+`navigation` in `docs.json` decides every link in the sidebar, tabs and pickers. Each layer is optional, and each theme places it differently.
+
+| Layer | In this kit |
+| --- | --- |
+| Products | **Docs** and **API** |
+| Versions | **v2** (Latest) and **v1** inside Docs |
+| Tabs | **Guides**, **Changelog** and the **Resources** menu |
+| Groups | **Get started**, **Write content**, **Customize**, **AI** |
+| Global anchors | Documentation, Community and Blog links |
+
+## Groups and pages
+
+```json docs.json
+{
+  "group": "Get started",
+  "icon": "rocket",
+  "pages": ["index", "quickstart", "development"]
+}
+```
+
+Nest a group inside `pages` to make a folder. The **Search** folder in the API reference is one.
+
+## Products, versions and tabs
+
+```json docs.json
+"products": [
+  {
+    "product": "Docs",
+    "versions": [
+      { "version": "v2", "tag": "Latest", "tabs": [] },
+      { "version": "v1", "tabs": [] }
+    ]
+  },
+  { "product": "API", "tabs": [] }
+]
+```
+
+Remove a layer when you don't need it. A single product with only groups is a valid site.
+
+See the [navigation docs](https://mintlify.com/docs/organize/navigation) for languages, dropdowns and anchors.

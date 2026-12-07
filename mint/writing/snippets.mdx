@@ -1,0 +1,21 @@
+---
+title: "Reusable snippets"
+description: "Write content once and use it on many pages."
+icon: "copy"
+---
+
+import SupportNote from "/snippets/support-note.mdx";
+
+Snippets live in `snippets/`. Import one at the top of a page, then use it like a component.
+
+```mdx
+import SupportNote from "/snippets/support-note.mdx";
+
+<SupportNote />
+```
+
+This is the snippet rendered:
+
+<SupportNote />
+
+Change `snippets/support-note.mdx` and every page that imports it updates.

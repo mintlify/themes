@@ -1,16 +1,42 @@
 ---
-title: "Sequoia is Built for Scale"
-sidebarTitle: "Intro to Sequoia"
-description: "Sequoia is a Mintlify theme designed for large-scale API documentation and complex developer platforms. It is built for teams whose documentation goes beyond a few pages and needs to support deep references, multiple products, and long-term growth without becoming overwhelming or hard to navigate."
+title: "Welcome to Sequoia"
+sidebarTitle: "Introduction"
+description: "A starter kit for Mintlify's Sequoia theme. Make it yours."
+icon: "house"
 ---
 
-<img src="/images/hero-light.svg" className="block dark:hidden w-full h-auto rounded-lg my-8" alt="Sequoia theme preview" />
-<img src="/images/hero-dark.svg" className="hidden dark:block w-full h-auto rounded-lg my-8" alt="Sequoia theme preview" />
+<img src="/images/hero-light.svg" alt="Hero" className="block rounded-xl dark:hidden" />
+<img src="/images/hero-dark.svg" alt="Hero" className="hidden rounded-xl dark:block" />
 
-## Space That Improves Readability
+This kit is a working docs site. Every page shows a feature you'll use, so read it once, then replace it with your own content.
 
-The theme uses grand, expansive layouts that give content room to breathe. Long API references become easier to scan, visual fatigue is reduced, and readers can move through complex sections without losing context, even during extended reading sessions.
+## Start here
 
-**Clear Structure at Every Level.** Sequoia emphasizes strong hierarchy and organization. Headings, navigation, and content sections guide users naturally through dense material, making it well suited for enterprise APIs where developers frequently jump between guides, concepts, and detailed references.
+<Columns cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart" cta="Go live">
+    Deploy your site and make your first change.
+  </Card>
+  <Card title="Write pages" icon="file-text" href="/writing/pages" cta="Write">
+    Frontmatter, Markdown and components.
+  </Card>
+  <Card title="Navigation" icon="map" href="/customize/navigation" cta="Organize">
+    Products, versions, tabs and groups.
+  </Card>
+  <Card title="API reference" icon="code" href="/api-reference/introduction" cta="Try it">
+    Send real requests to the Petstore API.
+  </Card>
+</Columns>
 
-**Designed for Serious Documentation.** This theme works especially well for public APIs, infrastructure tools, and documentation-first products. It delivers a professional, premium feel without unnecessary decoration.
+## Make it yours
+
+<Steps>
+  <Step title="Brand it">
+    Change `name`, `colors` and `logo` in `docs.json`. See [Theme and branding](/customize/theme).
+  </Step>
+  <Step title="Swap the API">
+    Replace `api-reference/openapi.json` with your own spec.
+  </Step>
+  <Step title="Replace the pages">
+    Rewrite or delete these pages, and update `navigation` to match.
+  </Step>
+</Steps>
