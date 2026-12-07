@@ -1,96 +1,38 @@
 ---
-title: 'Development'
-description: 'Learn how to preview changes locally'
+title: "Development"
+description: "Preview and check your docs on your computer."
 ---
 
 <Info>
-  **Prerequisite** You should have installed Node.js (version 18.10.0 or
-  higher).
+  The CLI needs Node.js 20.17 or later.
 </Info>
 
-Step 1. Install Mintlify on your OS:
-
-<CodeGroup>
-
-```bash npm
-npm i -g mintlify
-```
-
-```bash yarn
-yarn global add mintlify
-```
-
-</CodeGroup>
-
-Step 2. Go to the docs are located (where you can find `docs.json`) and run the following command:
+## Preview
 
 ```bash
-mintlify dev
+mint dev
 ```
 
-The documentation website is now available at `http://localhost:3000`.
+The preview reloads as you save. Use `--port` to run it somewhere other than port 3000.
 
-### Custom Ports
+## Check before you push
 
-Mintlify uses port 3000 by default. You can use the `--port` flag to customize the port Mintlify runs on. For example, use this command to run in port 3333:
+| Command | What it does |
+| --- | --- |
+| `mint validate` | Checks pages, components and OpenAPI specs, then builds the site |
+| `mint validate --fix` | Fixes what it safely can, such as renamed components |
+| `mint broken-links` | Lists internal links that point nowhere |
+| `mint update` | Updates the CLI |
 
-```bash
-mintlify dev --port 3333
-```
+## Work with an AI agent
 
-You will see an error like this if you try to run Mintlify in a port that's already taken:
-
-```md
-Error: listen EADDRINUSE: address already in use :::3000
-```
-
-## Mintlify Versions
-
-Each CLI is linked to a specific version of Mintlify. Please update the CLI if your local website looks different than production.
-
-<CodeGroup>
-
-```bash npm
-npm i -g mintlify@latest
-```
-
-```bash yarn
-yarn global upgrade mintlify
-```
-
-</CodeGroup>
-
-## Deployment
-
-<Tip>
-  Unlimited editors available under the [Startup
-  Plan](https://mintlify.com/pricing)
-</Tip>
-
-You should see the following if the deploy successfully went through:
-
-<Frame>
-  <img src="/images/checks-passed.png" style={{ borderRadius: '0.5rem' }} />
-</Frame>
-
-## Troubleshooting
-
-Here's how to solve some common problems when working with the CLI.
+`AGENTS.md` at the root of this kit tells coding agents how to work on these docs. Run `mint instructions` to print the same guidance in your terminal.
 
 <AccordionGroup>
-  <Accordion title="Mintlify is not loading">
-    Update to Node v18. Run `mintlify install` and try again.
+  <Accordion title="The preview doesn't match production" icon="triangle-alert">
+    Run `mint update`. The preview uses the CLI's own copy of the theme.
   </Accordion>
-  <Accordion title="No such file or directory on Windows">
-Go to the `C:/Users/Username/.mintlify/` directory and remove the `mint`
-folder. Then Open the Git Bash in this location and run `git clone
-https://github.com/mintlify/mint.git`.
-
-Repeat step 3.
-
-  </Accordion>
-  <Accordion title="Getting an unknown error">
-    Try navigating to the root of your device and delete the ~/.mintlify folder.
-    Then run `mintlify dev` again.
+  <Accordion title="A page is missing from the sidebar" icon="list-tree">
+    Add it to `navigation` in `docs.json`. Pages don't appear on their own.
   </Accordion>
 </AccordionGroup>

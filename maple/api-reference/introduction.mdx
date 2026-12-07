@@ -1,34 +1,27 @@
 ---
-title: 'Introduction'
-description: 'Example section for showcasing API endpoints'
-icon: 'webhook'
+title: "Introduction"
+description: "The Petstore API, with a live playground."
 ---
 
-<Note>
-  If you're not looking to build API reference documentation, you can delete
-  this section by removing the api-reference folder.
-</Note>
+These pages are generated from `api-reference/openapi.json`, a trimmed copy of the [Swagger Petstore](https://petstore3.swagger.io) spec. Select **Try it** on any endpoint to send a real request.
 
-## Welcome
+## Base URL
 
-There are two ways to build API documentation: [OpenAPI](https://www.mintlify.com/docs/api-playground/openapi-setup) and [MDX components](https://www.mintlify.com/docs/api-playground/mdx-overview). For the starter kit, we are using the following OpenAPI specification.
-
-<Card
-  title="Plant Store Endpoints"
-  icon="leaf"
-  href="https://github.com/mintlify/starter/blob/main/api-reference/openapi.json"
->
-  View the OpenAPI specification file
-</Card>
+```
+https://petstore3.swagger.io/api/v3
+```
 
 ## Authentication
 
-All API endpoints are authenticated using Bearer tokens and picked up from the specification file.
+Send your key in the `api_key` header. The Petstore accepts any value, such as `special-key`.
 
-```json
-"security": [
-  {
-    "bearerAuth": []
-  }
-]
+```bash
+curl https://petstore3.swagger.io/api/v3/pet/10 \
+  -H "api_key: special-key"
 ```
+
+<Note>
+  The Petstore is a public demo server. Data you create can be changed or deleted by anyone.
+</Note>
+
+Point `openapi` in a page's frontmatter at an operation, such as `openapi: "GET /pet/{petId}"`, to make an endpoint page.

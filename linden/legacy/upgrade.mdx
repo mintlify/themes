@@ -1,0 +1,16 @@
+---
+title: "Upgrade to v2"
+description: "Move from version 1 to version 2."
+---
+
+<Steps>
+  <Step title="Update the CLI">
+    Run `npm i -g mint@latest`.
+  </Step>
+  <Step title="Turn on the new theme">
+    Add `"themeVersion": 2` to `docs.json`.
+  </Step>
+  <Step title="Fix what changed">
+    Run `mint validate --fix`. It renames components that v2 replaced, such as `CardGroup` to `Columns`.
+  </Step>
+</Steps>
