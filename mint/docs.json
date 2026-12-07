@@ -1,6 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
+  "themeVersion": 2,
   "name": "Mint Starter Kit",
   "colors": {
     "primary": "#16A34A",
@@ -35,7 +36,7 @@
         ]
       },
       {
-        "tab": "API Reference",
+        "tab": "API reference",
         "groups": [
           {
             "group": "API Documentation",
@@ -51,6 +52,12 @@
               "api-reference/endpoint/delete"
             ]
           }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "pages": [
+          "changelog"
         ]
       }
     ],

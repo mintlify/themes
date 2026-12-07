@@ -1,6 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "linden",
+  "themeVersion": 2,
   "name": "Linden Starter Kit",
   "colors": {
     "primary": "#FF5522",
@@ -22,46 +23,81 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "tabs": [
+    "products": [
       {
-        "tab": "Documentation",
-        "groups": [
+        "product": "Docs",
+        "icon": "book-open",
+        "tabs": [
           {
-            "group": "Get Started",
-            "pages": [
-              "welcome",
-              "quickstart",
-              "development"
+            "tab": "Documentation",
+            "versions": [
+              {
+                "version": "v2",
+                "groups": [
+                  {
+                    "group": "Get Started",
+                    "pages": [
+                      "welcome",
+                      "quickstart",
+                      "development"
+                    ]
+                  },
+                  {
+                    "group": "Essentials",
+                    "pages": [
+                      "essentials/markdown",
+                      "essentials/code",
+                      "essentials/images",
+                      "essentials/settings",
+                      "essentials/navigation",
+                      "essentials/reusable-snippets"
+                    ]
+                  }
+                ]
+              },
+              {
+                "version": "v1",
+                "groups": [
+                  {
+                    "group": "Get Started",
+                    "pages": [
+                      "versions/v1/introduction",
+                      "versions/v1/migrate"
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
-            "group": "Essentials",
+            "tab": "Changelog",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/settings",
-              "essentials/navigation",
-              "essentials/reusable-snippets"
+              "changelog"
             ]
           }
         ]
       },
       {
-        "tab": "API Reference",
-        "groups": [
+        "product": "API",
+        "icon": "code",
+        "tabs": [
           {
-            "group": "API Documentation",
-            "pages": [
-              "api-reference/introduction"
-            ]
-          },
-          {
-            "group": "Endpoint Examples",
-            "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete"
+            "tab": "API reference",
+            "groups": [
+              {
+                "group": "API Documentation",
+                "pages": [
+                  "api-reference/introduction"
+                ]
+              },
+              {
+                "group": "Endpoint Examples",
+                "pages": [
+                  "api-reference/endpoint/get",
+                  "api-reference/endpoint/create",
+                  "api-reference/endpoint/delete"
+                ]
+              }
             ]
           }
         ]

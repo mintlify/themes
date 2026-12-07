@@ -1,6 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "sequoia",
+  "themeVersion": 2,
   "name": "Sequoia Docs",
   "colors": {
     "primary": "#808e02",
@@ -15,7 +16,6 @@
     "tabs": [
       {
         "tab": "Guides",
-        "align": "start",
         "groups": [
           {
             "group": "GETTING STARTED",
@@ -40,8 +40,7 @@
         ]
       },
       {
-        "tab": "API Reference",
-        "align": "end",
+        "tab": "API reference",
         "groups": [
           {
             "group": "API Documentation",
@@ -59,27 +58,14 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Changelog",
+        "pages": [
+          "changelog"
+        ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Community",
-          "href": "https://mintlify.com/community",
-          "icon": "slack"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",

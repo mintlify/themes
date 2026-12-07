@@ -1,6 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "luma",
+  "themeVersion": 2,
   "name": "Luma Docs",
   "colors": {
     "primary": "#ff7819",
@@ -39,7 +40,7 @@
         ]
       },
       {
-        "tab": "API Reference",
+        "tab": "API reference",
         "groups": [
           {
             "group": "API Documentation",
@@ -59,49 +60,12 @@
         ]
       },
       {
-        "tab": "Resources",
-        "icon": "book-open",
-        "menu": [
-          {
-            "item": "Changelog",
-            "icon": "list-timeline",
-            "description": "Latest updates and releases",
-            "href": "https://mintlify.com/docs/changelog"
-          },
-          {
-            "item": "Blog",
-            "icon": "newspaper",
-            "description": "Articles and tutorials",
-            "href": "https://mintlify.com/blog"
-          },
-          {
-            "item": "Careers",
-            "icon": "briefcase",
-            "description": "Join our growing team",
-            "href": "https://mintlify.com/careers"
-          }
+        "tab": "Changelog",
+        "pages": [
+          "changelog"
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Community",
-          "href": "https://mintlify.com/community",
-          "icon": "slack"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
