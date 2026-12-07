@@ -29,11 +29,9 @@
             "tabs": [
               {
                 "tab": "Guides",
-                "icon": "book",
                 "groups": [
                   {
                     "group": "Get started",
-                    "icon": "rocket",
                     "pages": [
                       "index",
                       "quickstart",
@@ -42,7 +40,6 @@
                   },
                   {
                     "group": "Write content",
-                    "icon": "pen-line",
                     "pages": [
                       "writing/pages",
                       "writing/components",
@@ -51,7 +48,6 @@
                   },
                   {
                     "group": "Customize",
-                    "icon": "palette",
                     "pages": [
                       "customize/navigation",
                       "customize/theme"
@@ -59,7 +55,6 @@
                   },
                   {
                     "group": "AI",
-                    "icon": "sparkles",
                     "pages": [
                       "ai/assistant",
                       "ai/agents"
@@ -69,14 +64,12 @@
               },
               {
                 "tab": "Changelog",
-                "icon": "clock",
                 "pages": [
                   "changelog"
                 ]
               },
               {
                 "tab": "Resources",
-                "icon": "compass",
                 "menu": [
                   {
                     "item": "Components",
@@ -105,7 +98,6 @@
             "tabs": [
               {
                 "tab": "Guides",
-                "icon": "book",
                 "groups": [
                   {
                     "group": "Get started",
@@ -127,7 +119,6 @@
         "tabs": [
           {
             "tab": "API reference",
-            "icon": "square-terminal",
             "groups": [
               {
                 "group": "Overview",
@@ -143,7 +134,6 @@
                   "api-reference/pets/delete",
                   {
                     "group": "Search",
-                    "icon": "search",
                     "expanded": true,
                     "pages": [
                       "api-reference/pets/list",
@@ -169,26 +159,7 @@
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "icon": "book-open",
-          "href": "https://mintlify.com/docs"
-        },
-        {
-          "anchor": "Community",
-          "icon": "users",
-          "href": "https://mintlify.com/community"
-        },
-        {
-          "anchor": "Blog",
-          "icon": "newspaper",
-          "href": "https://mintlify.com/blog"
-        }
-      ]
-    }
+    ]
   },
   "contextual": {
     "options": [
