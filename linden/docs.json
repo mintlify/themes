@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "linden",
-  "themeVersion": 2,
+  "version": 2,
   "name": "Linden Starter Kit",
   "colors": {
     "primary": "#FF5522",
