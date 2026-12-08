@@ -1,0 +1,40 @@
+---
+title: "Quickstart"
+description: "Get your docs site live, then make your first change."
+---
+
+## Create your site
+
+<Steps>
+  <Step title="Sign up">
+    Go to [mintlify.com/start](https://mintlify.com/start) and connect GitHub. Mintlify creates a docs repository from a starter kit like this one.
+  </Step>
+  <Step title="Check the live site">
+    Your site deploys to `https://<your-project>.mintlify.site`. Every push to the default branch publishes again. Follow each deploy on the [Publishes](https://app.mintlify.com/publishes) page.
+  </Step>
+  <Step title="Make a change">
+    Edit a page in the [web editor](https://app.mintlify.com/editor) and select **Publish**, or edit the files locally and push.
+  </Step>
+</Steps>
+
+## Edit locally
+
+Install the CLI to preview changes before you push.
+
+<CodeGroup>
+
+```bash npm
+npm i -g mint
+```
+
+```bash pnpm
+pnpm add -g mint
+```
+
+</CodeGroup>
+
+Run `mint dev` in the folder that holds `docs.json`, then open `http://localhost:3000`. See [Development](/development) for the other commands.
+
+<Check>
+  You're live. Next, replace this kit's pages with your own, starting with [Write pages](/writing/pages).
+</Check>

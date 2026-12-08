@@ -1,0 +1,156 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "willow",
+  "themeVersion": 2,
+  "name": "Willow Starter Kit",
+  "colors": {
+    "primary": "#006AD4",
+    "light": "#007FFF",
+    "dark": "#006AD4"
+  },
+  "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "index",
+              "quickstart",
+              "development"
+            ]
+          },
+          {
+            "group": "Write content",
+            "pages": [
+              "writing/pages",
+              "writing/components",
+              "writing/snippets"
+            ]
+          },
+          {
+            "group": "Customize",
+            "pages": [
+              "customize/navigation",
+              "customize/theme"
+            ]
+          },
+          {
+            "group": "AI",
+            "pages": [
+              "ai/assistant",
+              "ai/agents"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api-reference/introduction"
+            ]
+          },
+          {
+            "group": "Pets",
+            "pages": [
+              "api-reference/pets/create",
+              "api-reference/pets/get",
+              "api-reference/pets/delete",
+              {
+                "group": "Search",
+                "expanded": true,
+                "pages": [
+                  "api-reference/pets/list",
+                  "api-reference/pets/find-by-tags"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Store",
+            "pages": [
+              "api-reference/store/inventory",
+              "api-reference/store/place-order"
+            ]
+          },
+          {
+            "group": "Webhooks",
+            "pages": [
+              "api-reference/webhooks/pet-adopted"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "pages": [
+          "changelog"
+        ]
+      },
+      {
+        "tab": "Resources",
+        "menu": [
+          {
+            "item": "Components",
+            "icon": "shapes",
+            "description": "Every component, with examples",
+            "href": "https://mintlify.com/docs/components"
+          },
+          {
+            "item": "Settings",
+            "icon": "settings",
+            "description": "The full docs.json reference",
+            "href": "https://mintlify.com/docs/organize/settings"
+          },
+          {
+            "item": "Starter kits",
+            "icon": "layout-template",
+            "description": "This kit in every theme",
+            "href": "https://github.com/mintlify/themes"
+          }
+        ]
+      }
+    ]
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://app.mintlify.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+---
+title: "Welcome to Willow"
+sidebarTitle: "Introduction"
+description: "A starter kit for Mintlify's Willow theme. Make it yours."
+---
+
+<img src="/images/hero-light.png" alt="Hero" className="block rounded-xl dark:hidden" />
+<img src="/images/hero-dark.png" alt="Hero" className="hidden rounded-xl dark:block" />
+
+This kit is a working docs site. Every page shows a feature you'll use, so read it once, then replace it with your own content.
+
+## Start here
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart" cta="Go live">
+    Deploy your site and make your first change.
+  </Card>
+  <Card title="Write pages" icon="file-text" href="/writing/pages" cta="Write">
+    Frontmatter, Markdown and components.
+  </Card>
+  <Card title="Navigation" icon="map" href="/customize/navigation" cta="Organize">
+    How this kit's navigation is built.
+  </Card>
+  <Card title="API reference" icon="code" href="/api-reference/introduction" cta="Try it">
+    Send real requests to the Petstore API.
+  </Card>
+</Columns>
+
+## Make it yours
+
+<Steps>
+  <Step title="Brand it">
+    Change `name`, `colors` and `logo` in `docs.json`. See [Theme and branding](/customize/theme).
+  </Step>
+  <Step title="Swap the API">
+    Replace `api-reference/openapi.json` with your own spec.
+  </Step>
+  <Step title="Replace the pages">
+    Rewrite or delete these pages, and update `navigation` to match.
+  </Step>
+</Steps>
