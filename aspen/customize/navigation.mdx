@@ -1,0 +1,36 @@
+---
+title: "Navigation"
+description: "How this kit's navigation is built."
+---
+
+`navigation` in `docs.json` decides every link in the navigation. Each layer is optional, and each theme places it differently.
+
+| Layer | In this kit |
+| --- | --- |
+| Tabs | **Guides**, **API reference**, **Changelog** and the **Resources** menu |
+| Groups | **Get started**, **Write content**, **Customize**, **AI** |
+
+## Groups and pages
+
+```json docs.json
+{
+  "group": "Get started",
+  "pages": ["index", "quickstart", "development"]
+}
+```
+
+Nest a group inside `pages` to make a folder. The **Search** folder in the API reference is one.
+
+## Top-level navigation
+
+```json docs.json
+"tabs": [
+  { "tab": "Guides", "groups": [] },
+  { "tab": "API reference", "groups": [] },
+  { "tab": "Changelog", "pages": ["changelog"] }
+]
+```
+
+A tab with a single page, like **Changelog**, has no sidebar.
+
+See the [navigation docs](https://mintlify.com/docs/organize/navigation) for products, versions, anchors, languages and dropdowns.
