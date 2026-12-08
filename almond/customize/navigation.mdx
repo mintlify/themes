@@ -1,16 +1,14 @@
 ---
 title: "Navigation"
-description: "How this kit's sidebar, tabs and pickers are built."
+description: "How this kit's navigation is built."
 ---
 
-`navigation` in `docs.json` decides every link in the sidebar, tabs and pickers. Each layer is optional, and each theme places it differently.
+`navigation` in `docs.json` decides every link in the navigation. Each layer is optional, and each theme places it differently.
 
 | Layer | In this kit |
 | --- | --- |
 | Products | **Docs** and **API** |
-| Versions | **v2** (Latest) and **v1** inside Docs |
-| Tabs | **Guides**, **Changelog** and the **Resources** menu |
-| Groups | **Get started**, **Write content**, **Customize**, **AI** |
+| Groups | **Get started**, **Write content**, **Customize**, **AI** | (plus **Updates** in Docs)
 
 ## Groups and pages
 
@@ -23,21 +21,15 @@ description: "How this kit's sidebar, tabs and pickers are built."
 
 Nest a group inside `pages` to make a folder. The **Search** folder in the API reference is one.
 
-## Products, versions and tabs
+## Top-level navigation
 
 ```json docs.json
 "products": [
-  {
-    "product": "Docs",
-    "versions": [
-      { "version": "v2", "tag": "Latest", "tabs": [] },
-      { "version": "v1", "tabs": [] }
-    ]
-  },
-  { "product": "API", "tabs": [] }
+  { "product": "Docs", "groups": [] },
+  { "product": "API", "groups": [] }
 ]
 ```
 
-Remove a layer when you don't need it. A single product with only groups is a valid site.
+Each product holds its own groups. There are no tabs or versions, so the sidebar is the whole navigation.
 
-See the [navigation docs](https://mintlify.com/docs/organize/navigation) for languages, dropdowns and anchors. A tab with a single page, like **Changelog**, has no sidebar.
+See the [navigation docs](https://mintlify.com/docs/organize/navigation) for products, versions, tabs, anchors, languages and dropdowns.
