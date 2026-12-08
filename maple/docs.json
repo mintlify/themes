@@ -14,145 +14,108 @@
     "dark": "/logo/dark.svg"
   },
   "navigation": {
-    "products": [
+    "tabs": [
       {
-        "product": "Docs",
-        "icon": "book-open",
-        "description": "Write, customize and ship your docs",
-        "versions": [
+        "tab": "Guides",
+        "groups": [
           {
-            "version": "v2",
-            "tag": "Latest",
-            "tabs": [
-              {
-                "tab": "Guides",
-                "groups": [
-                  {
-                    "group": "Get started",
-                    "pages": [
-                      "index",
-                      "quickstart",
-                      "development"
-                    ]
-                  },
-                  {
-                    "group": "Write content",
-                    "pages": [
-                      "writing/pages",
-                      "writing/components",
-                      "writing/snippets"
-                    ]
-                  },
-                  {
-                    "group": "Customize",
-                    "pages": [
-                      "customize/navigation",
-                      "customize/theme"
-                    ]
-                  },
-                  {
-                    "group": "AI",
-                    "pages": [
-                      "ai/assistant",
-                      "ai/agents"
-                    ]
-                  }
-                ]
-              },
-              {
-                "tab": "Changelog",
-                "pages": [
-                  "changelog"
-                ]
-              },
-              {
-                "tab": "Resources",
-                "menu": [
-                  {
-                    "item": "Components",
-                    "icon": "shapes",
-                    "description": "Every component, with examples",
-                    "href": "https://mintlify.com/docs/components"
-                  },
-                  {
-                    "item": "Settings",
-                    "icon": "settings",
-                    "description": "The full docs.json reference",
-                    "href": "https://mintlify.com/docs/organize/settings"
-                  },
-                  {
-                    "item": "Starter kits",
-                    "icon": "layout-template",
-                    "description": "This kit in every theme",
-                    "href": "https://github.com/mintlify/themes"
-                  }
-                ]
-              }
+            "group": "Get started",
+            "pages": [
+              "index",
+              "quickstart",
+              "development"
             ]
           },
           {
-            "version": "v1",
-            "tabs": [
-              {
-                "tab": "Guides",
-                "groups": [
-                  {
-                    "group": "Get started",
-                    "pages": [
-                      "legacy/introduction",
-                      "legacy/upgrade"
-                    ]
-                  }
-                ]
-              }
+            "group": "Write content",
+            "pages": [
+              "writing/pages",
+              "writing/components",
+              "writing/snippets"
+            ]
+          },
+          {
+            "group": "Customize",
+            "pages": [
+              "customize/navigation",
+              "customize/theme"
+            ]
+          },
+          {
+            "group": "AI",
+            "pages": [
+              "ai/assistant",
+              "ai/agents"
             ]
           }
         ]
       },
       {
-        "product": "API",
-        "icon": "code",
-        "description": "The Petstore API, with a live playground",
-        "tabs": [
+        "tab": "API reference",
+        "groups": [
           {
-            "tab": "API reference",
-            "groups": [
+            "group": "Overview",
+            "pages": [
+              "api-reference/introduction"
+            ]
+          },
+          {
+            "group": "Pets",
+            "pages": [
+              "api-reference/pets/create",
+              "api-reference/pets/get",
+              "api-reference/pets/delete",
               {
-                "group": "Overview",
+                "group": "Search",
+                "expanded": true,
                 "pages": [
-                  "api-reference/introduction"
-                ]
-              },
-              {
-                "group": "Pets",
-                "pages": [
-                  "api-reference/pets/create",
-                  "api-reference/pets/get",
-                  "api-reference/pets/delete",
-                  {
-                    "group": "Search",
-                    "expanded": true,
-                    "pages": [
-                      "api-reference/pets/list",
-                      "api-reference/pets/find-by-tags"
-                    ]
-                  }
-                ]
-              },
-              {
-                "group": "Store",
-                "pages": [
-                  "api-reference/store/inventory",
-                  "api-reference/store/place-order"
-                ]
-              },
-              {
-                "group": "Webhooks",
-                "pages": [
-                  "api-reference/webhooks/pet-adopted"
+                  "api-reference/pets/list",
+                  "api-reference/pets/find-by-tags"
                 ]
               }
             ]
+          },
+          {
+            "group": "Store",
+            "pages": [
+              "api-reference/store/inventory",
+              "api-reference/store/place-order"
+            ]
+          },
+          {
+            "group": "Webhooks",
+            "pages": [
+              "api-reference/webhooks/pet-adopted"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "pages": [
+          "changelog"
+        ]
+      },
+      {
+        "tab": "Resources",
+        "menu": [
+          {
+            "item": "Components",
+            "icon": "shapes",
+            "description": "Every component, with examples",
+            "href": "https://mintlify.com/docs/components"
+          },
+          {
+            "item": "Settings",
+            "icon": "settings",
+            "description": "The full docs.json reference",
+            "href": "https://mintlify.com/docs/organize/settings"
+          },
+          {
+            "item": "Starter kits",
+            "icon": "layout-template",
+            "description": "This kit in every theme",
+            "href": "https://github.com/mintlify/themes"
           }
         ]
       }
