@@ -1,0 +1,37 @@
+---
+title: "Write pages"
+description: "Frontmatter, Markdown and images."
+---
+
+Every page is an `.mdx` file. Its path is its URL: `writing/pages.mdx` is served at `/writing/pages`.
+
+## Frontmatter
+
+```mdx writing/pages.mdx
+---
+title: "Write pages"
+description: "Frontmatter, Markdown and images."
+---
+```
+
+`title` and `description` appear at the top of the page and in search results. Add `tag: "New"` to show a badge next to the page in the sidebar.
+
+## Markdown
+
+Write **bold**, *italic*, `inline code` and [links](/quickstart) as usual. Headings at level 2 and 3 fill the table of contents.
+
+> Quotes, lists and tables work too.
+
+1. Numbered lists
+2. Keep their order
+
+- Bulleted lists
+  - Can nest
+
+## Images
+
+Put images in `images/` and link them from the site root.
+
+<Frame caption="Wrap an image in a Frame to give it a border and a caption.">
+  <img src="/images/checks-passed.png" alt="A pull request with passing checks" />
+</Frame>
